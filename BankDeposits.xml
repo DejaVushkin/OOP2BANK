@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bank xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="BankDeposits.xsd">
+
+    <Deposit accountId="id_2" type="SAVINGS">
+        <Name>MonoBank</Name>
+        <Country>Ukraine</Country>
+        <Depositor>Premudryi N. V.</Depositor>
+        <Amount>50000</Amount>
+        <Profitability>5.0</Profitability>
+        <TimeConstraints>24</TimeConstraints>
+    </Deposit>
+</Bank>

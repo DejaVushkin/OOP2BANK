@@ -1,0 +1,15 @@
+
+target/
+*.class
+
+
+.vscode/
+bin/
+
+
+.idea/
+*.iml
+
+
+.DS_Store
+thumbs.db
